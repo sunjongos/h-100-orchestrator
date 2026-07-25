@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "h100-orchestrator"
+version = "1.0.0"
+authors = [
+  { name="LUCA Systems", email="sunjongos@gmail.com" },
+]
+description = "World-Class Multi-Agent Control Engine powered by Harness Engineering, Dynamic State-Graph (DAG) Orchestration, and Neuro-Symbolic Reasoning"
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "pydantic>=2.0",
+    "requests>=2.28.0",
+]
+
+[project.scripts]
+h100-orchestrator = "h100_orchestrator.orchestrator:main"
